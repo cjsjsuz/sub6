@@ -1,32 +1,32 @@
 # 本轮订阅生成报告
 
-生成时间：2026-11-29 07:10:44（北京时间）
+生成时间：2026-11-29 12:50:25（北京时间）
 
 ## 漏斗
 
 | 阶段 | 数量 |
 |---|---|
-| 原始解析 | 7042 |
-| 合法 | 7042 |
-| 去重 | 5368 |
-| TCP 存活 | 2066 |
+| 原始解析 | 6644 |
+| 合法 | 6643 |
+| 去重 | 5460 |
+| TCP 存活 | 1821 |
 | 最终保留 | 600 |
 
 ## 源状态
 
-- anaer: 2095 条（ok）
-- mahdibland: 4420 条（ok）
-- Peasoft: 318 条（ok）
+- anaer: 1795 条（ok）
+- mahdibland: 4332 条（ok）
+- Peasoft: 306 条（ok）
 - Eternity: 199 条（ok）
-- Pawdroid: 10 条（ok）
+- Pawdroid: 12 条（ok）
 
 ## 地区分布
 
-US:352 ??:140 BR:19 GB:18 CA:15 IT:10 FR:8 NL:5 SG:5 AU:4 CH:4 JP:4 DE:3 HK:2 KR:2 ZA:2 TH:1 UA:1 SE:1 AT:1 ES:1 RU:1 NO:1
+US:253 ??:200 GB:23 JP:16 CA:15 ES:12 BR:12 IT:10 NL:9 FR:8 KR:7 DE:7 AU:6 SG:5 HK:5 CH:5 ZA:2 NO:1 UA:1 AT:1 SE:1 RU:1
 
 ## 协议分布
 
-vmess:380 ss:100 trojan:93 vless:14 hysteria2:13
+vmess:320 trojan:134 ss:129 hysteria2:12 vless:5
 
 ## 说明
 
