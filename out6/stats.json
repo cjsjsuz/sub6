@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09 01:57:36",
-  "generated_at_utc": "2026-12-08T17:57:36Z",
+  "generated_at": "2026-12-09 11:12:55",
+  "generated_at_utc": "2026-12-09T03:12:55Z",
   "sources": [
     {
       "name": "anaer",
@@ -19,7 +19,7 @@
     },
     {
       "name": "Eternity",
-      "count": 200,
+      "count": 199,
       "status": "ok"
     },
     {
@@ -28,44 +28,43 @@
       "status": "ok"
     }
   ],
-  "raw": 7327,
-  "valid": 7327,
-  "uniq": 5558,
+  "raw": 7326,
+  "valid": 7326,
+  "uniq": 5612,
   "screened": true,
-  "tcp_alive": 2209,
+  "tcp_alive": 2245,
   "kept": 600,
   "by_region": {
     "??": 146,
-    "US": 348,
+    "US": 353,
     "AU": 5,
     "DE": 9,
-    "GB": 25,
-    "BR": 15,
-    "IT": 10,
+    "GB": 22,
     "SG": 6,
-    "CA": 6,
     "NL": 6,
+    "IT": 9,
+    "CA": 7,
+    "BR": 15,
     "FR": 8,
-    "JP": 4,
-    "UA": 1,
+    "HK": 1,
     "CH": 3,
     "AT": 1,
+    "JP": 3,
     "SE": 1,
+    "UA": 1,
     "ES": 1,
-    "HK": 1,
-    "RU": 1,
     "ZA": 2,
     "KR": 1
   },
   "by_proto": {
     "hysteria2": 16,
-    "vmess": 388,
-    "ss": 77,
-    "trojan": 101,
-    "vless": 18
+    "vmess": 390,
+    "vless": 16,
+    "ss": 76,
+    "trojan": 102
   },
   "tcp_ms_median": 7,
-  "elapsed_s": 31.8,
+  "elapsed_s": 32.7,
   "files": [
     "sub.txt",
     "links.txt",
