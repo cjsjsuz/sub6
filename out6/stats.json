@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18 11:24:49",
-  "generated_at_utc": "2026-12-18T03:24:49Z",
+  "generated_at": "2026-12-18 19:50:00",
+  "generated_at_utc": "2026-12-18T11:50:00Z",
   "sources": [
     {
       "name": "anaer",
@@ -14,7 +14,7 @@
     },
     {
       "name": "Peasoft",
-      "count": 367,
+      "count": 365,
       "status": "ok"
     },
     {
@@ -28,45 +28,44 @@
       "status": "ok"
     }
   ],
-  "raw": 6894,
-  "valid": 6893,
-  "uniq": 5626,
+  "raw": 6892,
+  "valid": 6891,
+  "uniq": 5650,
   "screened": true,
-  "tcp_alive": 1975,
+  "tcp_alive": 1997,
   "kept": 600,
   "by_region": {
-    "??": 212,
+    "??": 217,
     "AU": 4,
-    "US": 280,
-    "IT": 12,
-    "GB": 21,
-    "CA": 9,
-    "JP": 8,
+    "US": 282,
+    "IT": 11,
+    "JP": 13,
+    "GB": 20,
     "NL": 6,
     "FR": 8,
     "KR": 1,
-    "DE": 6,
+    "DE": 3,
     "UA": 3,
     "CZ": 1,
-    "ES": 2,
-    "CH": 7,
-    "HK": 1,
+    "ES": 1,
+    "CH": 3,
     "SE": 2,
+    "HK": 1,
     "FI": 1,
     "SG": 3,
-    "MY": 1,
-    "BR": 11,
+    "BR": 12,
+    "CA": 7,
     "TW": 1
   },
   "by_proto": {
     "hysteria2": 19,
-    "vmess": 317,
-    "ss": 161,
-    "trojan": 101,
+    "vmess": 326,
+    "ss": 145,
+    "trojan": 108,
     "vless": 2
   },
   "tcp_ms_median": 16,
-  "elapsed_s": 35.9,
+  "elapsed_s": 31.7,
   "files": [
     "sub.txt",
     "links.txt",
