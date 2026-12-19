@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19 19:17:29",
-  "generated_at_utc": "2026-12-19T11:17:29Z",
+  "generated_at": "2026-12-20 00:19:44",
+  "generated_at_utc": "2026-12-19T16:19:44Z",
   "sources": [
     {
       "name": "anaer",
@@ -9,7 +9,7 @@
     },
     {
       "name": "mahdibland",
-      "count": 4464,
+      "count": 4495,
       "status": "ok"
     },
     {
@@ -28,44 +28,43 @@
       "status": "ok"
     }
   ],
-  "raw": 7557,
-  "valid": 7557,
-  "uniq": 5850,
+  "raw": 7588,
+  "valid": 7588,
+  "uniq": 5846,
   "screened": true,
-  "tcp_alive": 2500,
+  "tcp_alive": 2492,
   "kept": 600,
   "by_region": {
-    "??": 172,
-    "US": 334,
+    "??": 173,
+    "US": 328,
     "AU": 4,
-    "DE": 7,
     "ES": 3,
-    "IT": 10,
-    "CA": 2,
-    "GB": 22,
-    "BR": 15,
+    "CA": 7,
+    "GB": 21,
     "FR": 8,
+    "BR": 15,
+    "DE": 9,
     "NL": 6,
     "UA": 3,
+    "IT": 10,
     "CZ": 1,
-    "CH": 1,
-    "SE": 2,
-    "PL": 1,
-    "HK": 1,
+    "CH": 2,
     "FI": 1,
+    "PL": 1,
+    "SE": 2,
+    "HK": 1,
     "SG": 4,
-    "MY": 1,
-    "JP": 2
+    "MY": 1
   },
   "by_proto": {
     "hysteria2": 21,
-    "vmess": 387,
-    "ss": 88,
-    "trojan": 94,
-    "vless": 10
+    "vmess": 383,
+    "ss": 112,
+    "vless": 3,
+    "trojan": 81
   },
-  "tcp_ms_median": 9,
-  "elapsed_s": 32.7,
+  "tcp_ms_median": 10,
+  "elapsed_s": 32.9,
   "files": [
     "sub.txt",
     "links.txt",
