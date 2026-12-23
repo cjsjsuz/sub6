@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23 20:56:06",
-  "generated_at_utc": "2026-12-23T12:56:06Z",
+  "generated_at": "2026-12-24 06:27:35",
+  "generated_at_utc": "2026-12-23T22:27:35Z",
   "sources": [
     {
       "name": "anaer",
-      "count": 1795,
+      "count": 2453,
       "status": "ok"
     },
     {
@@ -14,7 +14,7 @@
     },
     {
       "name": "Peasoft",
-      "count": 383,
+      "count": 323,
       "status": "ok"
     },
     {
@@ -24,52 +24,51 @@
     },
     {
       "name": "Pawdroid",
-      "count": 12,
+      "count": 4,
       "status": "ok"
     }
   ],
-  "raw": 6897,
-  "valid": 6896,
-  "uniq": 5650,
+  "raw": 7487,
+  "valid": 7487,
+  "uniq": 5836,
   "screened": true,
-  "tcp_alive": 2035,
+  "tcp_alive": 2561,
   "kept": 600,
   "by_region": {
     "HK": 4,
-    "GB": 16,
-    "??": 220,
+    "GB": 17,
+    "NL": 7,
+    "??": 177,
     "ES": 2,
-    "PL": 2,
-    "IN": 1,
-    "FR": 5,
-    "IT": 6,
-    "NO": 1,
+    "IT": 5,
     "SE": 1,
-    "TR": 1,
+    "NO": 1,
+    "PL": 2,
     "ZA": 1,
     "AU": 4,
-    "US": 261,
-    "CA": 27,
-    "UA": 3,
-    "DE": 4,
-    "NL": 8,
+    "IN": 1,
+    "FR": 4,
+    "TR": 1,
+    "US": 326,
+    "TH": 1,
+    "CA": 20,
+    "BR": 14,
+    "UA": 2,
+    "DE": 2,
     "CZ": 1,
-    "CH": 2,
-    "SG": 2,
-    "BR": 12,
-    "JP": 11,
-    "TW": 2,
-    "KR": 3
+    "CH": 1,
+    "SG": 4,
+    "JP": 2
   },
   "by_proto": {
-    "trojan": 131,
-    "hysteria2": 21,
-    "vmess": 312,
-    "ss": 132,
-    "vless": 4
+    "trojan": 113,
+    "vmess": 369,
+    "hysteria2": 20,
+    "ss": 86,
+    "vless": 12
   },
-  "tcp_ms_median": 23,
-  "elapsed_s": 32.7,
+  "tcp_ms_median": 6,
+  "elapsed_s": 32.1,
   "files": [
     "sub.txt",
     "links.txt",
