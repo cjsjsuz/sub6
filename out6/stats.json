@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28 05:44:39",
-  "generated_at_utc": "2026-12-27T21:44:39Z",
+  "generated_at": "2026-12-28 12:02:23",
+  "generated_at_utc": "2026-12-28T04:02:23Z",
   "sources": [
     {
       "name": "anaer",
@@ -32,22 +32,22 @@
   "valid": 4952,
   "uniq": 4156,
   "screened": true,
-  "tcp_alive": 1470,
+  "tcp_alive": 1467,
   "kept": 600,
   "by_region": {
-    "??": 234,
+    "??": 236,
     "AU": 5,
-    "HK": 4,
     "IT": 26,
-    "US": 122,
+    "HK": 4,
     "CA": 28,
+    "US": 120,
     "GB": 63,
-    "DE": 31,
-    "FR": 12,
-    "NL": 9,
     "UA": 9,
-    "CH": 8,
+    "NL": 9,
+    "FR": 12,
+    "DE": 31,
     "CZ": 1,
+    "CH": 8,
     "SE": 3,
     "PL": 3,
     "BR": 20,
@@ -56,18 +56,17 @@
     "FI": 1,
     "RU": 2,
     "JP": 2,
-    "ZA": 1,
-    "SG": 6
+    "SG": 7
   },
   "by_proto": {
     "hysteria2": 21,
-    "vmess": 279,
+    "vmess": 280,
     "trojan": 11,
-    "ss": 283,
+    "ss": 282,
     "vless": 6
   },
-  "tcp_ms_median": 45,
-  "elapsed_s": 24.2,
+  "tcp_ms_median": 50,
+  "elapsed_s": 24.9,
   "files": [
     "sub.txt",
     "links.txt",
